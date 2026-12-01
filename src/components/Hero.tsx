@@ -54,11 +54,29 @@ export function Hero() {
           {hero.line}
         </motion.p>
 
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.5 }}
+          className="mt-8 flex flex-wrap gap-x-8 gap-y-4"
+        >
+          {hero.facts.map((fact) => (
+            <div key={fact.label}>
+              <p className="text-xs tracking-[0.2em] text-charcoal/50 uppercase">
+                {fact.label}
+              </p>
+              <p className="mt-1 font-display text-xl text-charcoal">
+                {fact.value}
+              </p>
+            </div>
+          ))}
+        </motion.div>
+
         <motion.a
           href="#contact"
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.55 }}
+          transition={{ duration: 0.7, delay: 0.6 }}
           className="mt-10 inline-flex w-fit items-center border border-charcoal px-7 py-3.5 text-sm tracking-[0.15em] text-charcoal uppercase transition-all duration-300 hover:bg-charcoal hover:text-ivory active:scale-[0.97]"
         >
           {hero.cta}

@@ -35,19 +35,6 @@ export function About() {
               </p>
             ))}
           </div>
-
-          <div className="mt-10 flex flex-wrap gap-x-10 gap-y-4 border-t border-charcoal/15 pt-8">
-            {about.facts.map((fact) => (
-              <div key={fact.label}>
-                <p className="text-xs tracking-[0.2em] text-charcoal/50 uppercase">
-                  {fact.label}
-                </p>
-                <p className="mt-1 font-display text-2xl text-charcoal">
-                  {fact.value}
-                </p>
-              </div>
-            ))}
-          </div>
         </Reveal>
       </div>
     </section>

@@ -1,4 +1,3 @@
-import aboutLakeside from "./assets/photos/about-lakeside.webp";
 import eventBanket from "./assets/photos/event-banket.webp";
 import eventMuonsac from "./assets/photos/event-muonsac.webp";
 import eventNguoilaodong from "./assets/photos/event-nguoilaodong.webp";
@@ -33,22 +32,22 @@ export const hero = {
   role: "TV PRESENTER & EVENT HOST",
   line: "5 năm kinh nghiệm dẫn chương trình",
   cta: "Kết nối cùng Huyền",
+  facts: [
+    { label: "Năm sinh", value: "1999" },
+    { label: "Chiều cao", value: "165 cm" },
+    { label: "Cân nặng", value: "55 kg" },
+    { label: "Quê quán", value: "Ninh Bình" },
+  ],
 };
 
 export const about = {
-  image: aboutLakeside,
+  image: tvWeather1,
   kicker: "Giới thiệu",
   heading: "Nguyễn Minh Huyền",
   paragraphs: [
     "Hiện là phát thanh viên, người dẫn chương trình tại Đài Phát thanh và Truyền hình Hà Nội, Minh Huyền gắn bó với nghề dẫn chương trình truyền hình và sự kiện đã 5 năm.",
     "Từ bản tin thời sự, dự báo thời tiết đến các chương trình truyền hình thực tế và sân khấu sự kiện, chị mang đến một phong thái dẫn dắt điềm tĩnh, tinh tế và giàu cảm xúc.",
     "Song song đó, chị còn là giáo viên giảng dạy kỹ năng giao tiếp, thuyết trình, sửa lỗi phát âm và chữa ngọng cho MC nhí tại Vietskill, CLB Nghệ thuật Nắng Sớm và Trung tâm Nghệ thuật New Day.",
-  ],
-  facts: [
-    { label: "Năm sinh", value: "1999" },
-    { label: "Chiều cao", value: "165 cm" },
-    { label: "Cân nặng", value: "55 kg" },
-    { label: "Quê quán", value: "Ninh Bình" },
   ],
 };
 
@@ -90,7 +89,7 @@ export const events = {
 };
 
 export const speechCorrection = {
-  kicker: "Chữa ngọng - Luyện giọng",
+  kicker: "Đào tạo",
   heading: "Chữa ngọng - Luyện giọng",
   description:
     "Hỗ trợ chữa ngọng, luyện phát âm và rèn giọng nói chuẩn cho người dẫn chương trình, phát thanh viên và người đi làm. Giảng dạy kỹ năng giao tiếp, thuyết trình tự tin và MC nhí tại Trung tâm MC Vietskill, CLB Nghệ thuật Nắng Sớm và Trung tâm Nghệ thuật New Day.",
@@ -103,14 +102,19 @@ export const speechCorrection = {
 
 export const trainingVideos = {
   kicker: "Video",
-  heading: "Video",
+  heading: "Video sản phẩm",
   description: "Một số video sản phẩm.",
   videos: [
     // ponytail: thay driveFileId bằng ID file Drive thật (mở file → Share → Copy link →
     // lấy đoạn giữa /file/d/ và /view), lấy từ folder:
     {
-      driveFileId: "1t7P3HXQBsuSTkem907VQz_q2XQG9fVdR",
-      title: "Dòng thời gian mùa thu",
+      youtubeId: "yEQpCDwsj70",
+      title: "Dẫn bản tin 126 chuyển động",
+      orientation: "landscape",
+    },
+    {
+      youtubeId: "F_S24J1KLEo",
+      title: "Dẫn bản tin thời tiết",
       orientation: "landscape",
     },
     {
@@ -121,6 +125,11 @@ export const trainingVideos = {
     {
       driveFileId: "1wIWAYzGB9_ep5UM2EcWbaogyyOo-un-j",
       title: "Cocacola",
+      orientation: "portrait",
+    },
+    {
+      driveFileId: "1t7P3HXQBsuSTkem907VQz_q2XQG9fVdR",
+      title: "Dòng thời gian mùa thu",
       orientation: "portrait",
     },
   ],
@@ -148,7 +157,10 @@ export const resume = {
     "Kỹ năng nắm bắt tâm lý trẻ em",
   ],
   certificates: [
-    { year: "2022", title: "Đào tạo giáo viên chữa ngọng chuyên sâu Vietskill" },
+    {
+      year: "2022",
+      title: "Đào tạo giáo viên chữa ngọng chuyên sâu Vietskill",
+    },
     { year: "2023", title: "Chứng chỉ tin học cơ bản" },
     {
       year: "2026",

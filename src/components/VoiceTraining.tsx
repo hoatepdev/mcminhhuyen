@@ -1,5 +1,5 @@
-import { trainingVideos } from '../content'
-import { Reveal } from './Reveal'
+import { trainingVideos } from "../content";
+import { Reveal } from "./Reveal";
 
 export function VoiceTraining() {
   return (
@@ -19,20 +19,36 @@ export function VoiceTraining() {
         </p>
       </Reveal>
 
-      <div className="mt-14 grid gap-6 md:grid-cols-3">
+      <div className="mt-14 grid gap-6 md:grid-flow-row-dense md:grid-cols-6">
         {trainingVideos.videos.map((video, i) => (
-          <Reveal key={video.title} delay={i * 0.08}>
+          <Reveal
+            key={video.title}
+            delay={i * 0.08}
+            className={
+              video.orientation === "landscape" ? "md:col-span-3" : "md:col-span-2"
+            }
+          >
             <div
               className={`overflow-hidden bg-charcoal/5 ${
-                video.orientation === 'portrait' ? 'aspect-[9/16]' : 'aspect-video'
+                video.orientation === "portrait"
+                  ? "aspect-[9/16]"
+                  : "aspect-video"
               }`}
             >
               <iframe
-                src={`https://drive.google.com/file/d/${video.driveFileId}/preview`}
+                src={
+                  "youtubeId" in video
+                    ? `https://www.youtube.com/embed/${video.youtubeId}`
+                    : `https://drive.google.com/file/d/${video.driveFileId}/preview`
+                }
                 title={video.title}
                 allow="autoplay"
                 allowFullScreen
-                className="h-full w-full"
+                className={
+                  video.orientation === "landscape"
+                    ? "h-[400%] w-[400%] -translate-x-[37.5%] -translate-y-[37.5%]"
+                    : "h-full w-full"
+                }
               />
             </div>
             <p className="mt-3 text-sm tracking-wide text-charcoal/70">
@@ -42,5 +58,5 @@ export function VoiceTraining() {
         ))}
       </div>
     </section>
-  )
+  );
 }
