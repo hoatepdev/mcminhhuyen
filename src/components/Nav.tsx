@@ -36,6 +36,17 @@ export function Nav() {
         <nav className="hidden items-center gap-10 md:flex">
           {nav.map((item) => {
             const isActive = active === item.href.slice(1)
+            if ('isButton' in item && item.isButton) {
+              return (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  className="bg-charcoal px-5 py-2 text-sm tracking-wide text-ivory transition-colors hover:bg-burgundy"
+                >
+                  {item.label}
+                </a>
+              )
+            }
             return (
               <a
                 key={item.href}

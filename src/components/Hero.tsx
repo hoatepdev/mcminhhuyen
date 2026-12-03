@@ -17,7 +17,7 @@ export function Hero() {
       ref={ref}
       className="relative flex min-h-screen flex-col pt-24 md:flex-row md:pt-0"
     >
-      <div className="order-2 flex flex-1 flex-col justify-center px-6 py-14 md:order-1 md:w-[42%] md:px-10 lg:px-16">
+      <div className="order-2 flex flex-1 flex-col justify-center px-6 py-14 md:order-1 md:w-[42%] md:px-10">
         <motion.p
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -40,29 +40,20 @@ export function Hero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.35 }}
-          className="mt-6 font-grotesk text-sm tracking-[0.2em] text-charcoal/70 uppercase md:text-base"
+          className="mt-6 font-grotesk text-base text-charcoal/70 md:text-lg"
         >
           {hero.role}
-        </motion.p>
-
-        <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.45 }}
-          className="mt-2 font-grotesk text-base text-charcoal/70"
-        >
-          {hero.line}
         </motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.5 }}
-          className="mt-8 flex flex-wrap gap-x-8 gap-y-4"
+          className="mt-8 grid grid-cols-3 gap-6"
         >
           {hero.facts.map((fact) => (
             <div key={fact.label}>
-              <p className="font-grotesk text-xs tracking-[0.2em] text-charcoal/50 uppercase">
+              <p className="font-grotesk text-xs tracking-[0.15em] text-charcoal/65 uppercase">
                 {fact.label}
               </p>
               <p className="mt-1 font-grotesk text-xl font-medium text-charcoal">
@@ -72,18 +63,28 @@ export function Hero() {
           ))}
         </motion.div>
 
-        <motion.a
-          href="#contact"
+        <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.6 }}
-          className="mt-10 inline-flex w-fit items-center border border-charcoal px-7 py-3.5 font-grotesk text-sm tracking-[0.15em] text-charcoal uppercase transition-all duration-300 hover:bg-charcoal hover:text-ivory active:scale-[0.97]"
+          className="mt-10 flex flex-wrap items-center gap-4"
         >
-          {hero.cta}
-        </motion.a>
+          <a
+            href="#contact"
+            className="inline-flex w-fit items-center bg-charcoal px-7 py-3.5 font-grotesk text-sm tracking-[0.15em] text-ivory uppercase transition-all duration-300 hover:bg-burgundy active:scale-[0.97]"
+          >
+            {hero.cta}
+          </a>
+          <a
+            href={hero.ctaSecondaryHref}
+            className="inline-flex w-fit items-center border border-charcoal/30 px-7 py-3.5 font-grotesk text-sm tracking-[0.15em] text-charcoal uppercase transition-all duration-300 hover:border-charcoal hover:bg-charcoal/5 active:scale-[0.97]"
+          >
+            {hero.ctaSecondary}
+          </a>
+        </motion.div>
       </div>
 
-      <div className="order-1 h-[58vh] w-full overflow-hidden md:order-2 md:h-screen md:w-[58%]">
+      <div className="relative order-1 h-[58vh] w-full overflow-hidden md:order-2 md:h-screen md:w-[58%]">
         <motion.div
           initial={{ opacity: 0, scale: 1.05 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -98,6 +99,7 @@ export function Hero() {
             fetchPriority="high"
           />
         </motion.div>
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-ivory/70 to-transparent md:w-32" />
       </div>
     </section>
   )

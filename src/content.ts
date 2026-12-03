@@ -21,25 +21,23 @@ import tvWeather2 from "./assets/photos/tv-weather-2.webp";
 export const nav = [
   { label: "Trang chủ", href: "#home" },
   { label: "Giới thiệu", href: "#about" },
-  { label: "Truyền hình", href: "#tv" },
-  { label: "Sự kiện", href: "#events" },
+  { label: "Dự án", href: "#tv" },
   { label: "Hình ảnh", href: "#gallery" },
-  { label: "Học vấn", href: "#resume" },
-  { label: "Liên hệ", href: "#contact" },
+  { label: "Liên hệ", href: "#contact", isButton: true },
 ] as const;
 
 export const hero = {
   image: heroLakeside,
   eyebrow: "MC · BIÊN TẬP VIÊN",
   name: "MINH HUYỀN",
-  role: "TV PRESENTER & EVENT HOST & VOICE TALENT",
-  line: "5 năm kinh nghiệm dẫn chương trình",
+  role: "Người dẫn chương trình truyền hình & sự kiện",
   cta: "Kết nối cùng Huyền",
+  ctaSecondary: "Xem showreel",
+  ctaSecondaryHref: "#training-videos",
   facts: [
-    { label: "Năm sinh", value: "1999" },
     { label: "Kinh nghiệm", value: "5 năm" },
-    { label: "Truyền hình", value: "3 chương trình" },
-    { label: "Quê quán", value: "Ninh Bình" },
+    { label: "Đài truyền hình", value: "Đài Hà Nội" },
+    { label: "Chương trình", value: "3 chương trình" },
   ],
 };
 
