@@ -45,7 +45,15 @@ export const about = {
   ],
 };
 
-export const tvPrograms = [
+type TVProgram = {
+  id: string;
+  title: string;
+  description: string;
+  images: string[];
+  imagePosition?: string;
+};
+
+export const tvPrograms: TVProgram[] = [
   {
     id: "thoi-tiet",
     title: "Dự báo thời tiết",
@@ -66,7 +74,7 @@ export const tvPrograms = [
     images: [tv1261, tv1262],
     imagePosition: "right",
   },
-] as const;
+];
 
 export const events = {
   kicker: "MC sự kiện",
