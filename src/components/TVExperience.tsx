@@ -24,6 +24,7 @@ export function TVExperience() {
                   alt={`${program.title} — Minh Huyền dẫn chương trình`}
                   loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
+                  style={{ objectPosition: program.imagePosition ?? "center" }}
                 />
               </div>
               <h3 className="mt-6 font-display text-2xl tracking-tight md:text-3xl">

@@ -5,9 +5,6 @@ import eventSeminar from "./assets/photos/event-seminar.webp";
 import eventTienghat from "./assets/photos/event-tienghat.webp";
 import eventYearend from "./assets/photos/event-yearend.webp";
 import heroLakeside from "./assets/photos/hero-lakeside.webp";
-import speech1 from "./assets/photos/speech-1.webp";
-import speech2 from "./assets/photos/speech-2.webp";
-import speech3 from "./assets/photos/speech-3.webp";
 import tv1261 from "./assets/photos/tv-126-1.webp";
 import tv1262 from "./assets/photos/tv-126-2.webp";
 import tvThoisu1 from "./assets/photos/tv-thoisu-1.webp";
@@ -20,7 +17,6 @@ export const nav = [
   { label: "Giới thiệu", href: "#about" },
   { label: "Truyền hình", href: "#tv" },
   { label: "Sự kiện", href: "#events" },
-  { label: "Chữa ngọng - Luyện giọng", href: "#voice-training" },
   { label: "Học vấn", href: "#resume" },
   { label: "Liên hệ", href: "#contact" },
 ] as const;
@@ -45,9 +41,7 @@ export const about = {
   kicker: "Giới thiệu",
   heading: "Nguyễn Minh Huyền",
   paragraphs: [
-    "Hiện là phát thanh viên, người dẫn chương trình tại Đài Phát thanh và Truyền hình Hà Nội, Minh Huyền gắn bó với nghề dẫn chương trình truyền hình và sự kiện đã 5 năm.",
-    "Từ bản tin thời sự, dự báo thời tiết đến các chương trình truyền hình thực tế và sân khấu sự kiện, chị mang đến một phong thái dẫn dắt điềm tĩnh, tinh tế và giàu cảm xúc.",
-    "Song song đó, chị còn là giáo viên giảng dạy kỹ năng giao tiếp, thuyết trình, sửa lỗi phát âm và chữa ngọng cho MC nhí tại Vietskill, CLB Nghệ thuật Nắng Sớm và Trung tâm Nghệ thuật New Day.",
+    "Minh Huyền hiện là phát thanh viên kiêm người dẫn chương trình tại Đài Phát thanh và Truyền hình Hà Nội. Với 5 năm gắn bó với nghề, cô đã đảm nhận nhiều vai trò đa dạng, từ bản tin thời sự, dự báo thời tiết đến các chương trình truyền hình thực tế và sân khấu sự kiện.",
   ],
 };
 
@@ -70,6 +64,7 @@ export const tvPrograms = [
     title: "126 Chuyển động",
     description: "Người dẫn chương trình chuyên mục 126 Chuyển động.",
     images: [tv1261, tv1262],
+    imagePosition: "right",
   },
 ] as const;
 
@@ -87,18 +82,6 @@ export const events = {
     { image: eventMuonsac, caption: "Muôn sắc Việt Nam" },
   ],
 };
-
-export const speechCorrection = {
-  kicker: "Đào tạo",
-  heading: "Chữa ngọng - Luyện giọng",
-  description:
-    "Hỗ trợ chữa ngọng, luyện phát âm và rèn giọng nói chuẩn cho người dẫn chương trình, phát thanh viên và người đi làm. Giảng dạy kỹ năng giao tiếp, thuyết trình tự tin và MC nhí tại Trung tâm MC Vietskill, CLB Nghệ thuật Nắng Sớm và Trung tâm Nghệ thuật New Day.",
-  photos: [
-    { image: speech3, caption: "Buổi học chữa ngọng 1-1" },
-    { image: speech1, caption: "Lớp học Nắng Sớm" },
-    { image: speech2, caption: "Lớp MC Nhí - Viet Skill" },
-  ],
-} as const;
 
 export const trainingVideos = {
   kicker: "Video",
@@ -150,24 +133,8 @@ export const resume = {
       year: "2023 - 2026",
     },
   ],
-  skills: [
-    "Kỹ năng dẫn chương trình",
-    "Kỹ năng đọc dưới hình",
-    "Kỹ năng giảng dạy về phát âm, thuyết trình",
-    "Kỹ năng nắm bắt tâm lý trẻ em",
-  ],
-  certificates: [
-    {
-      year: "2022",
-      title: "Đào tạo giáo viên chữa ngọng chuyên sâu Vietskill",
-    },
-    { year: "2023", title: "Chứng chỉ tin học cơ bản" },
-    {
-      year: "2026",
-      title:
-        "Chứng chỉ Giáo dục kỹ năng sống và tổ chức hoạt động giáo dục ngoài giờ chính khóa",
-    },
-  ],
+  skills: ["Kỹ năng dẫn chương trình", "Kỹ năng đọc dưới hình"],
+  certificates: [{ year: "2023", title: "Chứng chỉ tin học cơ bản" }],
   partners: [
     "VTV5",
     "MB Bank",

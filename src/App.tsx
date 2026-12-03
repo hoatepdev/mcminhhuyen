@@ -6,7 +6,6 @@ import { Footer } from './components/Footer'
 import { Hero } from './components/Hero'
 import { Nav } from './components/Nav'
 import { Resume } from './components/Resume'
-import { SpeechCorrection } from './components/SpeechCorrection'
 import { TVExperience } from './components/TVExperience'
 import { VoiceTraining } from './components/VoiceTraining'
 
@@ -19,7 +18,6 @@ function App() {
         <About />
         <TVExperience />
         <EventMC />
-        <SpeechCorrection />
         <VoiceTraining />
         <Resume />
         <Contact />
