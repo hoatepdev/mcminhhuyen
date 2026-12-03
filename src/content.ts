@@ -82,8 +82,7 @@ export const tvPrograms: TVProgram[] = [
 ];
 
 export const events = {
-  kicker: "MC sự kiện",
-  heading: "Dẫn dắt mọi sân khấu",
+  heading: "MC sự kiện - Dẫn dắt mọi sân khấu",
   description:
     "Từ gala âm nhạc, hội thảo trực tuyến đến các chương trình truyền hình trực tiếp, Minh Huyền mang đến phong thái dẫn dắt chuyên nghiệp, tự tin trên mọi sân khấu.",
   photos: [
@@ -97,13 +96,11 @@ export const events = {
 };
 
 export const gallery = {
-  kicker: "Hình ảnh",
   heading: "Khoảnh khắc trên sóng",
   photos: [gallery1, gallery2, gallery3, gallery4, gallery5, gallery7],
 } as const;
 
 export const trainingVideos = {
-  kicker: "Video",
   heading: "Video sản phẩm",
   description: "Một số video sản phẩm.",
   videos: [
@@ -145,8 +142,7 @@ export const trainingVideos = {
 } as const;
 
 export const resume = {
-  kicker: "Hồ sơ",
-  heading: "Học vấn & Kỹ năng",
+  heading: "Học vấn",
   education: [
     {
       school: "Trường Đại học Sư phạm Nghệ thuật Trung ương",
@@ -159,8 +155,6 @@ export const resume = {
       year: "2023 - 2026",
     },
   ],
-  skills: ["Kỹ năng dẫn chương trình", "Kỹ năng đọc dưới hình"],
-  certificates: [{ year: "2023", title: "Chứng chỉ tin học cơ bản" }],
   partners: [
     "VTV5",
     "MB Bank",
