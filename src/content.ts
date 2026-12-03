@@ -4,6 +4,12 @@ import eventNguoilaodong from "./assets/photos/event-nguoilaodong.webp";
 import eventSeminar from "./assets/photos/event-seminar.webp";
 import eventTienghat from "./assets/photos/event-tienghat.webp";
 import eventYearend from "./assets/photos/event-yearend.webp";
+import gallery1 from "./assets/photos/gallery-1.webp";
+import gallery2 from "./assets/photos/gallery-2.webp";
+import gallery3 from "./assets/photos/gallery-3.webp";
+import gallery4 from "./assets/photos/gallery-4.webp";
+import gallery5 from "./assets/photos/gallery-5.webp";
+import gallery7 from "./assets/photos/gallery-7.webp";
 import heroLakeside from "./assets/photos/hero-lakeside.webp";
 import tv1261 from "./assets/photos/tv-126-1.webp";
 import tv1262 from "./assets/photos/tv-126-2.webp";
@@ -17,6 +23,7 @@ export const nav = [
   { label: "Giới thiệu", href: "#about" },
   { label: "Truyền hình", href: "#tv" },
   { label: "Sự kiện", href: "#events" },
+  { label: "Hình ảnh", href: "#gallery" },
   { label: "Học vấn", href: "#resume" },
   { label: "Liên hệ", href: "#contact" },
 ] as const;
@@ -25,13 +32,13 @@ export const hero = {
   image: heroLakeside,
   eyebrow: "MC · BIÊN TẬP VIÊN",
   name: "MINH HUYỀN",
-  role: "TV PRESENTER & EVENT HOST",
+  role: "TV PRESENTER & EVENT HOST & VOICE TALENT",
   line: "5 năm kinh nghiệm dẫn chương trình",
   cta: "Kết nối cùng Huyền",
   facts: [
     { label: "Năm sinh", value: "1999" },
-    { label: "Chiều cao", value: "165 cm" },
-    { label: "Cân nặng", value: "55 kg" },
+    { label: "Kinh nghiệm", value: "5 năm" },
+    { label: "Truyền hình", value: "3 chương trình" },
     { label: "Quê quán", value: "Ninh Bình" },
   ],
 };
@@ -91,6 +98,12 @@ export const events = {
   ],
 };
 
+export const gallery = {
+  kicker: "Hình ảnh",
+  heading: "Khoảnh khắc trên sóng",
+  photos: [gallery1, gallery2, gallery3, gallery4, gallery5, gallery7],
+} as const;
+
 export const trainingVideos = {
   kicker: "Video",
   heading: "Video sản phẩm",
@@ -102,11 +115,13 @@ export const trainingVideos = {
       youtubeId: "yEQpCDwsj70",
       title: "Dẫn bản tin 126 chuyển động",
       orientation: "landscape",
+      scale: true,
     },
     {
       youtubeId: "F_S24J1KLEo",
       title: "Dẫn bản tin thời tiết",
       orientation: "landscape",
+      scale: true,
     },
     {
       driveFileId: "1A61gs-6LvtDtYM2a4mnKhwenf9DsQeU-",
@@ -119,9 +134,14 @@ export const trainingVideos = {
       orientation: "portrait",
     },
     {
-      driveFileId: "1t7P3HXQBsuSTkem907VQz_q2XQG9fVdR",
-      title: "Dòng thời gian mùa thu",
+      driveFileId: "1erUXV6jUgBxXrk5_aJv8KJV0jovg8A8Z",
+      title: "VinFast",
       orientation: "portrait",
+    },
+    {
+      driveFileId: "1IOaH7JMRD3I6jwLvx4rAY7kv3TfEMAKW",
+      title: "Tiếng hát Hà Nội",
+      orientation: "landscape",
     },
   ],
 } as const;
@@ -154,8 +174,14 @@ export const resume = {
   ],
 } as const;
 
+export const statement = {
+  lead: "Mỗi lần lên sóng là một lần",
+  highlight: "chạm đến khán giả thật",
+  tail: "bằng sự chuyên nghiệp và tận tâm.",
+};
+
 export const contact = {
-  heading: "LET'S WORK TOGETHER",
+  heading: "CÙNG HUYỀN LÊN SÓNG",
   description:
     "Sẵn sàng đồng hành cùng chương trình truyền hình hoặc sự kiện của bạn. Liên hệ trực tiếp để trao đổi lịch dẫn chương trình.",
   phone: "0965 560 699",

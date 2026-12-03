@@ -69,9 +69,16 @@ export function Resume() {
         <h3 className="text-xs tracking-[0.2em] text-charcoal/50 uppercase">
           Đơn vị đã hợp tác
         </h3>
-        <p className="mt-4 text-sm leading-relaxed text-charcoal/70">
-          {resume.partners.join(' · ')}
-        </p>
+        <div className="mt-5 flex flex-wrap gap-3">
+          {resume.partners.map((partner) => (
+            <span
+              key={partner}
+              className="rounded-full border border-charcoal/20 px-4 py-2 text-sm text-charcoal/75 transition-colors duration-300 hover:border-burgundy hover:text-burgundy"
+            >
+              {partner}
+            </span>
+          ))}
+        </div>
       </Reveal>
     </section>
   )

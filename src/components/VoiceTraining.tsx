@@ -45,7 +45,7 @@ export function VoiceTraining() {
                 allow="autoplay"
                 allowFullScreen
                 className={
-                  video.orientation === "landscape"
+                  "scale" in video && video.scale
                     ? "h-[400%] w-[400%] -translate-x-[37.5%] -translate-y-[37.5%]"
                     : "h-full w-full"
                 }
